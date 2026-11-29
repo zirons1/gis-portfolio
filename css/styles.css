@@ -7358,6 +7358,12 @@ textarea.form-control-lg {
   display: block;
 }
 
+.img-pair img {
+  width: 50%; 
+  height: auto;
+  display: block;
+}
+
 .flex-shrink-0 {
   flex-shrink: 0 !important;
 }
